@@ -30,6 +30,12 @@ Documentation for Java Project (dm107 project)
 | id     | id to change |
 | Response ok:     | Status 200 |
 
+
+| POST        |  /entrega         | 
+| ------------- |:-------------:| 
+| Required fields        |  client_id,num_pedido  | 
+| Response ok:     | Entrega criada com sucesso! |
+
 **Body:**
 ```
 {
