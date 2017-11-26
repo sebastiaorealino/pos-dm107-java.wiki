@@ -15,7 +15,7 @@ Documentation for Java Project (dm107 project)
 **Body:**
 ```
 {
-	"num_pedido": "Naoo",
+	"num_pedido": "8",
 	"recebedor_nome": "1212312",
 	"recebedor_cpf": "1231233123",
 	"client_id": "5",
@@ -24,7 +24,19 @@ Documentation for Java Project (dm107 project)
 ```
 
 ### /entrega
-| DELETE        |  /entrega/{id}         | 
+| GET        |  /entrega         | 
+| queryParam |  numPedido         | 
 | ------------- |:-------------:| 
 | id     | id to change |
-| Response ok:     | Entrega DELETADA com sucesso! |
+| Response ok:     | Status 200 |
+
+**Body:**
+```
+{
+	"num_pedido": "5",
+	"recebedor_nome": "1212312",
+	"recebedor_cpf": "1231233123",
+	"client_id": "5",
+	"data_entrega": "10/11/2017"
+}
+```
