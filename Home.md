@@ -10,7 +10,6 @@ Documentation for Java Project (dm107 project)
 | POST        |  /entrega         | 
 | ------------- |:-------------:| 
 | Required fields        |  client_id,num_pedido  | 
-| ------------- |:-------------:| 
 | Response ok:     | Entrega criada com sucesso! |
 
 **Body:**
